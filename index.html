@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bank-checker</title>
+</head>
+<body>
+<h1>Bank-checker</h1>
+<p>Bank-checker is a private, single-tenant tool run by a small business for its own bookkeeping.
+It is not offered to the public and has no sign-up.</p>
+<p>It reconciles incoming payments with the business's own order spreadsheets. Payment
+notifications reach it as screenshots sent to a private Telegram bot and as "money received"
+emails from Wise, forwarded to one dedicated mailbox that the business owns.</p>
+<p>For the mailbox it uses the Gmail API with the read-only scope
+(<code>gmail.readonly</code>): it reads only the forwarded Wise notifications in that one
+mailbox, and never sends, changes or deletes mail.</p>
+<p>The tool never moves money, never logs into a bank and never holds bank credentials.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</body>
+</html>

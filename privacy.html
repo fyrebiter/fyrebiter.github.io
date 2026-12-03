@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bank-checker — Privacy policy</title>
+</head>
+<body>
+<h1>Bank-checker — Privacy policy</h1>
+<p>Effective 3 December 2026.</p>
+
+<h2>Who uses it</h2>
+<p>Bank-checker is used only by the business that runs it, for its own bookkeeping. No one
+outside the business signs in to it.</p>
+
+<h2>What Google data it accesses</h2>
+<p>It uses the Gmail API with the read-only scope <code>https://www.googleapis.com/auth/gmail.readonly</code>
+on one dedicated mailbox owned by the business. That mailbox receives only Wise "money received"
+notifications forwarded by the business's own mail filters. Bank-checker reads those messages:
+the sender, the payment amount and currency, the payer name, the payment reference, the Wise
+transfer number, and the headers that show the message came from Wise. It does not send, modify,
+label or delete any mail, and it does not access any other mailbox or any other Google data
+through this sign-in.</p>
+
+<h2>How the data is used</h2>
+<p>The payment details are matched with the business's own order records to tell whether an
+order has been paid. The result is shown to the business owner in a private Telegram bot and as
+notes in the business's own spreadsheets.</p>
+
+<h2>Storage and retention</h2>
+<p>Data is stored only on a computer owned and operated by the business. Original messages are
+kept for 90 days and then deleted; the payment record derived from them is kept as part of the
+business's accounting records. The sign-in token is stored in a file readable only by the
+operating-system user that runs the tool.</p>
+
+<h2>Sharing</h2>
+<p>Gmail data is not sold, not used for advertising, and not shared with anyone, with one
+exception: when a payment needs the business owner's manual review, its payer name, reference,
+amount and date are sent to Google's Gemini API (paid tier) to score how closely the payer name
+resembles the names on candidate orders. The Gemini API's paid tier does not use this data to
+train models, and Bank-checker never uses Gmail data to train any model. Bank-checker's use and
+transfer of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including the Limited Use requirements.</p>
+
+<h2>Revoking access</h2>
+<p>The mailbox owner can revoke Bank-checker's access at any time at
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: open an issue at <a href="https://github.com/fyrebiter/fyrebiter.github.io/issues">github.com/fyrebiter/fyrebiter.github.io/issues</a>.</p>
+</body>
+</html>
